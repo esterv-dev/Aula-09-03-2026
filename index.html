@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="Mensagem()">Clique Aqui</button>
+    <p id="mensagem"></p>
+    <br>
+   
+    <!-- */ -->
+    
+    <input id="input1" type="text" placeholder="digite seu nome">
+    <button onclick="Nome()">Clique</button>
+    <p id="Mostrarnome"></p>
+    <br>
+
+    <!--  -->
+    <input id="n1" type="text" placeholder="digite o 1º n">
+    <br>
+       <input id="n2" type="text" placeholder="digite o 2º n">
+       <br>
+       <button onclick="Somasimples()">Clique</button>
+       <p id="somasimple"></p>
+
+  <!--  -->
+
+  <button onclick="Contador()">Clique para contar</button>
+  <p id="contador"></p>
+
+  <!--  -->
+  <button onclick="Vermelho()">Vermelho</button>
+  <button onclick="Azul()">Azul</button>
+  <p id="Mudarcor">Olá</p>
+
+  <!--  -->
+     <input id="n3" type="text" placeholder="digite o 1º n">
+    <br>
+       <input id="n4" type="text" placeholder="digite o 2º n">
+       <br>
+       <button onclick="Multiplicarsimples()">Clique</button>
+       <p id="resultadom"></p>
+
+       <!--  -->
+       <input id="digitaridade" type="text" placeholder="digite sua idade">
+       <button onclick="MostrarIdade()">Clique</button>
+       <p id="idadep"></p>
+
+       <!--  -->
+       <p id="TextoOriginal">Texto Original</p>
+       <button onclick="AlterarTexto()">Alterar Texto</button>
+
+
+       <!--  -->
+
+     <h3 id="mostrareesconder">Bem vindooo</h3>
+     <button onclick="MostrareEsconder()">Clique para esconder</button>
+     <br>
+     <!--  -->
+     <br>
+     <input id="n6" type="text" placeholder="digite o numero 1">
+     <br>
+         <input id="n7" type="text" placeholder="digite o numero 2">
+         <br>
+         <button onclick="Soma2()">somar</button>
+         <br>
+          <button onclick="Sub2()">subtrair</button>
+          <br>
+           <button onclick="Mult2()">multiplicar</button>
+           <br>
+            <button onclick="Div2()">dividir</button>
+            <br>
+            <p id="resultado8"></p>
+   
+   
+   
+   
+   <script>
+        function Mensagem(){
+        document.getElementById("mensagem").textContent = "Olá, seja bem-vindo!"
+        }
+
+        function Nome(){
+        let Nome = document.getElementById("input1").value
+
+        document.getElementById("Mostrarnome").textContent = "Olá, " + Nome
+        }
+        function Somasimples(){
+        let A = Number(document.getElementById("n1").value)
+        let B = Number(document.getElementById("n2").value)
+        let resultado = A+B
+        document.getElementById("somasimple").textContent = resultado
+        }
+
+        let contador =0;
+        function Contador(){
+        document.getElementById("contador").textContent = contador++
+        }
+
+        function Vermelho(){
+            document.getElementById("Mudarcor").style.color = 'red'
+        }
+
+        function Azul(){
+            document.getElementById("Mudarcor").style.color ='blue'
+        }
+
+        function Multiplicarsimples(){
+        let C = Number(document.getElementById("n3").value)
+         let D = Number(document.getElementById("n4").value)
+        let resultado2 = C*D
+        document.getElementById("resultadom").textContent = resultado2
+        }
+
+        function MostrarIdade(){
+            let idade = (document.getElementById("digitaridade").value)
+            document.getElementById("idadep").textContent = "Sua idade é " + idade
+        }
+        function AlterarTexto(){
+            document.getElementById("TextoOriginal").textContent= "Texto alterado com JavaScript"
+        }
+
+        function MostrareEsconder(){
+           let elemento = document.getElementById("mostrareesconder")
+           if (elemento.style.display ==="none"){
+            elemento.style.display ="block";
+
+           }
+           else{
+             elemento.style.display = "none";
+           }
+        }
+
+        function Soma2(){
+            let X = Number(document.getElementById("n6").value)
+              let Y = Number(document.getElementById("n7").value)
+              let resultado5 = X+Y
+              document.getElementById("resultado8").textContent = resultado5
+        }
+           function Sub2(){
+            let X = Number(document.getElementById("n6").value)
+              let Y = Number(document.getElementById("n7").value)
+              let resultado5 = X-Y
+              document.getElementById("resultado8").textContent = resultado5
+        }
+
+           function Mult2(){
+            let X = Number(document.getElementById("n6").value)
+              let Y = Number(document.getElementById("n7").value)
+              let resultado5 = X*Y
+              document.getElementById("resultado8").textContent = resultado5
+        }
+
+           function Div2(){
+            let X = Number(document.getElementById("n6").value)
+              let Y = Number(document.getElementById("n7").value)
+              let resultado5 = X/Y
+              document.getElementById("resultado8").textContent = resultado5
+        }
+
+
+
+
+
+
+    </script>
+</body>
+</html>
